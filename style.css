@@ -81,7 +81,7 @@ body{
 .choice.disabled{ pointer-events:none; opacity:.6; transform:none; }
 .choice.correct{ background:linear-gradient(180deg, rgba(46,204,113,.25), rgba(255,255,255,.03)); border-color:rgba(46,204,113,.8); }
 .choice.wrong{ background:linear-gradient(180deg, rgba(255,71,87,.25), rgba(255,255,255,.03)); border-color:rgba(255,71,87,.8); }
-.choice .label{ font-weight:700; min-width:28px; text-align:center; }
+.choice .label{ font-weight:700; min-width:28px; text-align:center; color: #fff;}
 
 /* Footer/status */
 .footer{ display:flex; justify-content:space-between; align-items:center; margin-top:8px; color:var(--muted); }
