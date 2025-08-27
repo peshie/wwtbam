@@ -76,7 +76,7 @@ body{
 
 /* Choices */
 .grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.choice{ border:1px solid rgba(255,255,255,.1); background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.04)); padding:12px; border-radius:12px; cursor:pointer; display:flex; gap:8px; align-items:center; position:relative; overflow:hidden; transition:all .18s ease; }
+.choice{ border:1px solid rgba(255,255,255,.1); background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.04)); padding:12px; border-radius:12px; cursor:pointer; display:flex; gap:8px; align-items:center; position:relative; overflow:hidden; transition:all .18s ease; color: #fff;}
 .choice:hover{ transform:translateY(-3px); outline:2px solid rgba(30,144,255,.18); }
 .choice.disabled{ pointer-events:none; opacity:.6; transform:none; }
 .choice.correct{ background:linear-gradient(180deg, rgba(46,204,113,.25), rgba(255,255,255,.03)); border-color:rgba(46,204,113,.8); }
