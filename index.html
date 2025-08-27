@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Who Wants To Be a Millionaire – Naija</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="ladder" aria-label="Prize Ladder">
+      <h2>Prize Ladder</h2>
+      <ul class="levels" id="levels"></ul>
+      <div style="margin-top:12px; font-size:13px; color:var(--muted)">
+        <div>Safe levels at <b>₦80,000</b> and <b>₦2,500,000</b>.</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="brand">
+        <div class="logo">Who Wants To Be a <b>Millionaire</b></div>
+        <div class="controls">
+          <button id="restartBtn" class="btn ghost" title="Restart game">Restart</button>
+          <button id="quitBtn" class="btn secondary" title="Walk away with current winnings">Walk Away</button>
+        </div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-meta">
+          <div>Q <span id="qIndex">1</span> / 15 • <span id="difficulty">easy</span></div>
+          <div class="lifelines">
+            <button id="fiftyBtn" class="btn" title="Remove two wrong options">50/50</button>
+            <button id="audienceBtn" class="btn" title="Ask the audience">Audience</button>
+          </div>
+        </div>
+        <div id="question" class="question-text">Loading…</div>
+        <div class="grid" id="choices"></div>
+        <div class="footer">
+          <div>Current: <b id="currentPrize">₦5,000</b></div>
+          <div>Guaranteed: <b id="guaranteedPrize">₦0</b></div>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <span class="badge" id="status">Good luck!</span>
+      </div>
+    </main>
+  </div>
+
+  <!-- Audience modal -->
+  <div class="modal" id="audienceModal" role="dialog" aria-modal="true" aria-labelledby="audTitle">
+    <div class="dialog">
+      <h3 id="audTitle">Audience Poll</h3>
+      <div id="audBars" class="bars"></div>
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:12px;">
+        <button class="btn secondary" id="closeAudience">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
